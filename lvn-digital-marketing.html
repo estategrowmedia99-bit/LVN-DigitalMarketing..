@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LVN Digital Marketing helps businesses grow with digital marketing, social media management, paid advertising, SEO and website solutions.">
+  <title>LVN Digital Marketing | Grow Your Business Online</title>
+  <style>
+    :root{--navy:#071a33;--navy2:#102b4e;--gold:#d6ad55;--cream:#f7f8fb;--ink:#172337;--muted:#667085}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{text-decoration:none;color:inherit}
+    .container{width:min(1120px,92%);margin:auto}
+    header{background:var(--navy);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 16px #0002}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:1.25rem;font-weight:800;letter-spacing:.5px}.brand span{color:var(--gold)}
+    nav{display:flex;gap:24px;align-items:center;font-size:.94rem}
+    nav a:hover{color:var(--gold)}
+    .nav-cta,.btn{display:inline-block;background:var(--gold);color:#101d30;padding:12px 20px;border-radius:7px;font-weight:700}
+    .menu-btn{display:none;background:none;border:1px solid #ffffff66;color:white;padding:8px 11px;border-radius:6px;font-size:1.1rem}
+    .hero{background:radial-gradient(circle at 80% 20%,#24466d 0,#102b4e 30%,#071a33 72%);color:white;padding:100px 0 94px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}
+    .eyebrow{color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.82rem}
+    h1{font-size:clamp(2.5rem,5vw,4.5rem);line-height:1.08;margin:16px 0 20px;max-width:700px}
+    .hero p{color:#d5dfec;max-width:620px;font-size:1.08rem;margin-bottom:28px}
+    .hero .btn{margin-right:10px}.btn-outline{display:inline-block;border:1px solid #ffffff88;color:#fff;padding:11px 19px;border-radius:7px;font-weight:700}
+    .hero-card{background:#ffffff10;border:1px solid #ffffff25;border-radius:18px;padding:30px;backdrop-filter:blur(8px)}
+    .hero-card h3{font-size:1.3rem;margin-bottom:12px;color:var(--gold)}
+    .hero-card p{font-size:.98rem;margin:0 0 14px}
+    .hero-stat{display:flex;justify-content:space-between;border-top:1px solid #ffffff30;padding-top:14px;margin-top:14px;color:#e5edf7}
+    section{padding:78px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 42px}
+    .section-head .eyebrow{color:#a67a24}.section-head h2{font-size:clamp(1.9rem,3vw,2.7rem);color:var(--navy);margin:8px 0 10px}
+    .section-head p{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+    .about-panel{background:var(--cream);padding:34px;border-radius:16px;border-left:5px solid var(--gold)}
+    .about-panel h3{font-size:1.5rem;color:var(--navy);margin-bottom:12px}
+    .about-copy h2{font-size:2rem;color:var(--navy);margin:10px 0 15px}.about-copy p{color:var(--muted);margin-bottom:14px}
+    .services{background:var(--cream)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{background:#fff;padding:27px;border-radius:13px;border:1px solid #e9edf3;box-shadow:0 8px 25px #102b4e08;transition:.2s}
+    .card:hover{transform:translateY(-5px);box-shadow:0 12px 30px #102b4e14}
+    .service-icon{width:48px;height:48px;border-radius:12px;background:#f8efd9;color:#946b1e;display:grid;place-items:center;font-size:1.35rem;margin-bottom:17px}
+    .card h3{color:var(--navy);margin-bottom:8px}.card p{color:var(--muted);font-size:.95rem}
+
+    .real-estate{background:linear-gradient(135deg,#f8f3e8,#fff 55%,#f3f6fa)}
+    .property-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .property-card{position:relative;min-height:220px;border-radius:15px;overflow:hidden;background:linear-gradient(145deg,#17395e,#071a33);color:#fff;padding:25px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 10px 28px #071a3320}
+    .property-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#061326dd,transparent 78%)}
+    .property-card>*{position:relative}
+    .property-card .property-tag{align-self:flex-start;background:var(--gold);color:#13233a;padding:5px 10px;border-radius:20px;font-size:.75rem;font-weight:800;margin-bottom:auto}
+    .property-card h3{font-size:1.45rem;margin:22px 0 5px}
+    .property-card p{color:#e0e8f2;font-size:.93rem}
+    .real-estate-cta{text-align:center;margin-top:32px}
+    .real-estate-cta p{color:var(--muted);margin-bottom:16px}
+    .industries{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+    .industry{background:#fff;border:1px solid #e5e9ef;border-radius:30px;padding:10px 17px;color:var(--navy);font-weight:600}
+    .packages{background:var(--navy);color:white}.packages .section-head h2{color:white}.packages .section-head p{color:#c5d1df}
+    .package-card{background:#fff;color:var(--ink);border-radius:14px;padding:30px;border:2px solid transparent}
+    .package-card.featured{border-color:var(--gold);transform:translateY(-8px)}
+    .package-card h3{color:var(--navy);font-size:1.35rem}.package-card p{color:var(--muted);margin:10px 0 18px}
+    .package-card ul{list-style:none;margin:18px 0 24px}.package-card li{padding:7px 0;border-bottom:1px solid #edf0f4;color:#465366}
+    .package-card li:before{content:"✓";color:#a67a24;font-weight:bold;margin-right:9px}
+    .package-card .btn{width:100%;text-align:center}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px}
+    .contact-info{background:var(--navy);color:white;border-radius:15px;padding:32px}
+    .contact-info h3{font-size:1.5rem;margin-bottom:12px}.contact-info p{color:#d1dbe8;margin-bottom:20px}
+    .contact-line{padding:12px 0;border-top:1px solid #ffffff25}
+    form{background:var(--cream);padding:30px;border-radius:15px}
+    .field{margin-bottom:15px}.field label{display:block;font-weight:700;color:var(--navy);margin-bottom:6px}
+    input,select,textarea{width:100%;padding:13px;border:1px solid #d7dee8;border-radius:7px;font:inherit;background:#fff}
+    textarea{min-height:120px;resize:vertical}
+    form button{border:0;cursor:pointer;font:inherit;width:100%}
+    footer{background:#041225;color:#d5dfec;padding:27px 0;text-align:center}
+    footer strong{color:var(--gold)}
+    .whatsapp{position:fixed;right:20px;bottom:20px;background:#20bd5a;color:#fff;border-radius:50px;padding:13px 18px;font-weight:700;box-shadow:0 5px 18px #0003;z-index:20}
+    @media(max-width:800px){
+      .menu-btn{display:block}nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:20px;flex-direction:column;align-items:flex-start}
+      nav.open{display:flex}.nav-cta{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:75px 0}
+      .cards{grid-template-columns:repeat(2,1fr)}.property-grid{grid-template-columns:repeat(2,1fr)}.package-card.featured{transform:none}
+    }
+    @media(max-width:540px){section{padding:58px 0}.cards,.property-grid{grid-template-columns:1fr}.hero .btn,.btn-outline{margin:5px 5px 5px 0}.hero-card{padding:23px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home">LVN <span>DIGITAL MARKETING</span></a>
+      <button class="menu-btn" aria-label="Toggle navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+      <nav>
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#real-estate">Real Estate</a><a href="#industries">Industries</a><a href="#packages">Packages</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/919591056606" target="_blank" rel="noopener">WhatsApp Us</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Your growth partner online</div>
+          <h1>Make Your Brand <span style="color:var(--gold)">Stand Out.</span></h1>
+          <p>We help businesses reach the right audience, build a stronger online presence and generate more enquiries through smart digital marketing.</p>
+          <a class="btn" href="#contact">Get a Free Consultation</a>
+          <a class="btn-outline" href="#services">Explore Services</a>
+        </div>
+        <div class="hero-card">
+          <h3>Grow with LVN</h3>
+          <p>Practical digital solutions designed around your business goals, audience and budget.</p>
+          <div class="hero-stat"><span>Social Media</span><strong>Build your brand</strong></div>
+          <div class="hero-stat"><span>Digital Ads</span><strong>Reach more people</strong></div>
+          <div class="hero-stat"><span>Web Solutions</span><strong>Get more enquiries</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-panel">
+          <div class="eyebrow">What we believe</div>
+          <h3>Every business deserves to grow online.</h3>
+          <p>From local businesses to growing companies, we focus on clear strategy, creative content and campaigns built around meaningful business goals.</p>
+        </div>
+        <div class="about-copy">
+          <div class="eyebrow">About us</div>
+          <h2>Digital marketing made for your business.</h2>
+          <p>LVN Digital Marketing helps businesses connect with customers in the places they spend time online. We bring strategy, creativity and digital tools together to strengthen your brand.</p>
+          <p>Whether you are starting out or looking to grow, we work with you to identify the right digital marketing approach for your needs.</p>
+          <a class="btn" href="#contact">Talk to Our Team</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">What we do</div><h2>Our Digital Marketing Services</h2><p>Flexible digital solutions to help your business get noticed, connect with customers and grow.</p></div>
+        <div class="cards">
+          <article class="card"><div class="service-icon">◎</div><h3>Social Media Management</h3><p>Plan and manage engaging content for platforms like Instagram and Facebook.</p></article>
+          <article class="card"><div class="service-icon">↗</div><h3>Meta Ads</h3><p>Reach relevant audiences through Facebook and Instagram advertising campaigns.</p></article>
+          <article class="card"><div class="service-icon">⌕</div><h3>Google Ads</h3><p>Connect with people searching for products and services like yours.</p></article>
+          <article class="card"><div class="service-icon">✦</div><h3>SEO</h3><p>Improve your website's search visibility with search engine optimisation.</p></article>
+          <article class="card"><div class="service-icon">▣</div><h3>Website Design</h3><p>Build a professional, mobile-friendly website that introduces your business.</p></article>
+          <article class="card"><div class="service-icon">▤</div><h3>Landing Pages</h3><p>Create focused pages that explain your offer and encourage customer enquiries.</p></article>
+          <article class="card"><div class="service-icon">▶</div><h3>Video Reels & Creatives</h3><p>Create promotional videos and visual content for your digital channels.</p></article>
+          <article class="card"><div class="service-icon">✉</div><h3>WhatsApp Marketing</h3><p>Use WhatsApp communication to respond to enquiries and engage customers.</p></article>
+          <article class="card"><div class="service-icon">▥</div><h3>Lead Generation</h3><p>Set up campaigns and enquiry pathways to help attract potential customers.</p></article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="real-estate" id="real-estate">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Featured industry • Real estate</div>
+          <h2>Real Estate Marketing That Makes Properties Stand Out</h2>
+          <p>Showcase properties beautifully and connect builders, developers, agents and property businesses with potential buyers through targeted digital marketing.</p>
+        </div>
+        <div class="property-grid">
+          <article class="property-card"><span class="property-tag">LAND & INVESTMENT</span><h3>Open Plots</h3><p>Promote plotted developments with engaging creatives, videos and enquiry campaigns.</p></article>
+          <article class="property-card"><span class="property-tag">MODERN LIVING</span><h3>Residential Apartments</h3><p>Highlight apartment features, amenities, location and project details to interested buyers.</p></article>
+          <article class="property-card"><span class="property-tag">PREMIUM HOMES</span><h3>Luxury Villas</h3><p>Present villa projects with premium visuals, walkthrough reels and focused campaigns.</p></article>
+          <article class="property-card"><span class="property-tag">LAND & LIFESTYLE</span><h3>Farm Lands</h3><p>Showcase farmland and lifestyle property offerings with informative digital content.</p></article>
+          <article class="property-card"><span class="property-tag">BUSINESS SPACES</span><h3>Commercial Properties</h3><p>Market shops, offices and commercial spaces to relevant business audiences.</p></article>
+          <article class="property-card"><span class="property-tag">PROJECT PROMOTION</span><h3>Real Estate Projects</h3><p>Build awareness for new launches, project milestones and property brands.</p></article>
+        </div>
+        <div class="real-estate-cta">
+          <p>Need more enquiries for your real estate project?</p>
+          <a class="btn" href="https://wa.me/919591056606?text=Hi%20LVN%2C%20I%20need%20digital%20marketing%20for%20my%20real%20estate%20project." target="_blank" rel="noopener">Promote My Property on WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="industries">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Who we help</div><h2>Solutions for Every Industry</h2><p>We work with businesses across different sectors. Tell us what you do and we'll discuss a suitable strategy.</p></div>
+        <div class="industries">
+          <span class="industry">Real Estate</span><span class="industry">Retail & Shopping</span><span class="industry">Restaurants & Cafes</span><span class="industry">Education</span><span class="industry">Healthcare</span><span class="industry">Beauty & Salons</span><span class="industry">Travel & Hospitality</span><span class="industry">Professional Services</span><span class="industry">Startups</span><span class="industry">Local Businesses</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="packages" id="packages">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Flexible plans</div><h2>Marketing Packages</h2><p>Choose a starting point. Final pricing can be tailored to your services, goals and campaign requirements.</p></div>
+        <div class="cards">
+          <article class="package-card"><h3>Starter</h3><p>For businesses building their online presence.</p><ul><li>Social media setup</li><li>Content planning</li><li>Basic creative support</li><li>Monthly performance review</li></ul><a class="btn" href="https://wa.me/919591056606?text=Hi%20LVN%2C%20I%20am%20interested%20in%20the%20Starter%20package." target="_blank" rel="noopener">Enquire Now</a></article>
+          <article class="package-card featured"><h3>Growth</h3><p>For businesses ready to expand their reach.</p><ul><li>Social media management</li><li>Campaign planning</li><li>Ad creative support</li><li>Lead enquiry strategy</li><li>Performance reporting</li></ul><a class="btn" href="https://wa.me/919591056606?text=Hi%20LVN%2C%20I%20am%20interested%20in%20the%20Growth%20package." target="_blank" rel="noopener">Enquire Now</a></article>
+          <article class="package-card"><h3>Premium</h3><p>For businesses looking for broader digital support.</p><ul><li>Multi-platform strategy</li><li>Social media management</li><li>Paid campaign management</li><li>Website / landing page guidance</li><li>Regular reporting</li></ul><a class="btn" href="https://wa.me/919591056606?text=Hi%20LVN%2C%20I%20am%20interested%20in%20the%20Premium%20package." target="_blank" rel="noopener">Enquire Now</a></article>
+        </div>
+        <p style="text-align:center;color:#c5d1df;font-size:.88rem;margin-top:22px">Advertising spend, website development and third-party costs may be quoted separately.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Let's talk</div><h2>Ready to Grow Your Business?</h2><p>Tell us a little about your business. We'll connect with you to discuss your digital marketing needs.</p></div>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Contact LVN Digital Marketing</h3>
+            <p>Have a question or want to discuss a marketing plan? Reach out to us.</p>
+            <div class="contact-line"><strong>Call / WhatsApp</strong><br><a href="tel:+919591056606">+91 95910 56606</a></div>
+            <div class="contact-line"><strong>WhatsApp</strong><br><a href="https://wa.me/919591056606" target="_blank" rel="noopener">Chat with us</a></div>
+            <div class="contact-line"><strong>Business enquiries</strong><br>Use the enquiry form and we'll get back to you.</div>
+          </div>
+          <form id="enquiryForm">
+            <div class="field"><label for="name">Your Name</label><input id="name" name="name" required placeholder="Enter your name"></div>
+            <div class="field"><label for="phone">Mobile Number</label><input id="phone" name="phone" required inputmode="tel" placeholder="Enter your mobile number"></div>
+            <div class="field"><label for="business">Business Name / Industry</label><input id="business" name="business" placeholder="e.g. Retail, Real Estate, Restaurant"></div>
+            <div class="field"><label for="service">Service Interested In</label><select id="service" name="service"><option>Social Media Management</option><option>Meta Ads</option><option>Google Ads</option><option>SEO</option><option>Website / Landing Page</option><option>Video Reels & Creatives</option><option>Lead Generation</option><option>Complete Digital Marketing</option><option>Other</option></select></div>
+            <div class="field"><label for="message">Your Requirement</label><textarea id="message" name="message" placeholder="Tell us what you want to achieve"></textarea></div>
+            <button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container">© <span id="year"></span> <strong>LVN Digital Marketing</strong>. All rights reserved.</div></footer>
+  <a class="whatsapp" href="https://wa.me/919591056606" target="_blank" rel="noopener" aria-label="Chat with LVN Digital Marketing on WhatsApp">☏ WhatsApp</a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('enquiryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const data = new FormData(this);
+      const message = `Hello LVN Digital Marketing!%0AName: ${encodeURIComponent(data.get('name'))}%0AMobile: ${encodeURIComponent(data.get('phone'))}%0ABusiness: ${encodeURIComponent(data.get('business') || 'Not provided')}%0AInterested in: ${encodeURIComponent(data.get('service'))}%0ARequirement: ${encodeURIComponent(data.get('message') || 'Not provided')}`;
+      window.open('https://wa.me/919591056606?text=' + message, '_blank');
+    });
+  </script>
+</body>
+</html>
